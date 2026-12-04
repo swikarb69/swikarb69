@@ -1,34 +1,81 @@
-### Swikar Bhattarai
 
-Data Scientist & Full-Stack AI Engineer · B.Tech CSE, KIIT University (2024)  
-Originally from Nepal — open to Data Science & AI roles and internships (including in Germany).
+# hey, i'm swikar 👋
 
-I build practical machine learning and generative AI applications, from exploratory analysis and predictive modeling to RAG systems and deployed full-stack tools.
+computer science student interested in **data science, machine learning & AI**.
 
-[LinkedIn](https://www.linkedin.com/in/swikar-bhattarai-11178b240) · [Email](mailto:bhattaraimail2me@gmail.com) · [GitHub](https://github.com/swikarb69)
+i enjoy exploring data, building intelligent applications, and turning ideas into practical projects.
 
-## Selected Projects
+currently learning, experimenting, and building things.
 
-- **[DataPilot AI](https://github.com/swikarb69/DataPilot-AI)** ([Live](https://data-pilot-ai-silk.vercel.app)) — Full-stack AI data analysis platform that cleans uploaded CSV/Excel datasets, runs EDA, generates Gemini-powered insights, and exports PDF reports.
-- **[DocMind](https://github.com/swikarb69/pdf-rag-chatbot)** ([Live](https://swikarb69-pdf-chatbot.streamlit.app/)) — Multi-PDF RAG chatbot built with Gemini 2.5 Flash, FAISS vector retrieval, and Streamlit with persistent storage and source citations.
-- **[Sales Forecasting](https://github.com/swikarb69/Sales-Forecasting)** — XGBoost forecasting pipeline trained on 3M+ rows using lag features, rolling statistics, and holiday signals (RMSLE `0.6035`).
-- **[Customer Churn Prediction](https://github.com/swikarb69/Customer-Churn-Prediction)** — Telecom churn classifier optimized for recall with SMOTE, Gradient Boosting, and threshold tuning (`0.45 → 0.62` recall).
-- **[CineMatch AI](https://github.com/swikarb69/CineMatch-AI)** — Content-based movie recommendation engine using similarity scoring, Scikit-Learn, and Streamlit.
-- **[Netflix Data Analysis](https://github.com/swikarb69/Netflix-Data-Analysis)** — Exploratory data analysis of Netflix's content library across genres, producing countries, release trends, and movie durations.
+---
 
-<details>
-<summary>More projects</summary>
+### 🛠️ technologies i work with
 
-- [House Price Predictor](https://github.com/swikarb69/house-price-predictor) — California housing price prediction web app built with Random Forest Regression and Streamlit.
-- [California Housing Classification](https://github.com/swikarb69/california-housing-classification) — Random Forest classifier predicting district ocean proximity.
-- [Call Break](https://github.com/swikarb69/Call-Break) — Mobile-friendly digital scorekeeper app built with Streamlit.
-- [AgentForge](https://github.com/swikarb69/AgentForge) · [codeguard-ai](https://github.com/swikarb69/codeguard-ai) · [MindDump-AI](https://github.com/swikarb69/MindDump-AI)
+**languages:** Python, JavaScript, C
 
-</details>
+**data science:** NumPy, Pandas, Matplotlib, Seaborn
 
-## Tech Stack
+**machine learning:** Scikit-learn, TensorFlow, Keras
 
-- **Languages:** Python, JavaScript, C
-- **Data & ML:** Pandas, NumPy, Scikit-Learn, XGBoost, PyTorch, TensorFlow, Matplotlib, Seaborn, Plotly
-- **AI & LLMs:** Gemini, LangChain, RAG, FAISS
-- **Web & Deployment:** FastAPI, React, Vite, Streamlit, Vercel, Render
+**AI & LLMs:** Gemini, RAG, FAISS
+
+**tools:** FastAPI, React, Streamlit, Git, GitHub
+
+---
+
+### 🚀 some things i've built
+
+**[AgentForge](https://github.com/swikarb69/AgentForge)**  
+an autonomous AI software engineering agent that turns GitHub issues into tested and reviewed pull requests.
+
+**[DataPilot AI](https://github.com/swikarb69)**  
+an AI-powered platform for data cleaning, exploratory analysis, and automated reports.
+
+**[DocMind](https://github.com/swikarb69)**  
+a PDF-based RAG chatbot for asking questions and getting context-aware answers.
+
+**[CineMatch AI](https://github.com/swikarb69)**  
+a movie recommendation system using collaborative and content-based filtering.
+
+**[House Price Predictor](https://github.com/swikarb69/house-price-predictor)**  
+a machine learning application for predicting California housing prices.
+
+**[Netflix Data Analysis](https://github.com/swikarb69)**  
+exploratory data analysis and visualization of Netflix's content catalogue.
+
+[view all repositories →](https://github.com/swikarb69?tab=repositories)
+
+---
+
+### 📚 currently learning
+
+- deep learning & neural networks
+- generative AI and LLM applications
+- machine learning engineering
+- data engineering
+
+---
+
+### 📊 this week i spent my time on
+
+<!-- Replace YOUR_WAKATIME_USERNAME with your WakaTime username -->
+
+[![wakatime](https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USERNAME&layout=compact&theme=transparent&hide_border=true)](https://wakatime.com/)
+
+---
+
+### 📈 my github stats
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=swikarb69&show_icons=true&hide_border=true&theme=transparent)](https://github.com/swikarb69)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=swikarb69&layout=compact&hide_border=true&theme=transparent)](https://github.com/swikarb69)
+
+---
+
+### 🤝 let's connect
+
+[LinkedIn](https://www.linkedin.com/in/swikar-bhattarai-11178b240/) · [Portfolio](https://folio-swikarb69.vercel.app/) · [GitHub](https://github.com/swikarb69)
+
+---
+
+*learning something new every day.*

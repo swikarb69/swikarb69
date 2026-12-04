@@ -34,7 +34,7 @@ currently learning, experimenting and occasionally breaking things :)
 
 if something i've built helped or inspired you, consider buying me a coffee :)
 
-<a href="[https://www.buymeacoffee.com/YOUR_USERNAME](https://buymeacoffee.com/bhattaraise)">
+<a href="(https://buymeacoffee.com/bhattaraise)">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="160" alt="Buy Me A Coffee">
 </a>
 

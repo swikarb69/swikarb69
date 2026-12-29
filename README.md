@@ -50,7 +50,7 @@ if something i've built helped or inspired you, consider buying me a coffee :)
 
 ### 🌐 find me around the internet
 
-[linkedin](https://www.linkedin.com/in/swikar-bhattarai-11178b240/) · [portfolio](https://folio-swikarb69.vercel.app/) · [github](https://github.com/swikarb69)
+[linkedin](https://www.linkedin.com/in/swikar-bhattarai-11178b240/) · [portfolio](https://portfolio-swikarb69.vercel.app/) · [github](https://github.com/swikarb69)
 
 ---
 

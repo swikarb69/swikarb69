@@ -15,89 +15,25 @@ concurrency:
 
 jobs:
   update-readme:
-    name: Update README WakaTime Statistics
+    name: Update WakaTime Statistics
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
     steps:
-      - name: Validate WakaTime API credentials and activity
-        env:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-        run: |
-          python - <<'PY'
-          import os
-          import json
-          import base64
-          import urllib.request
-          import urllib.error
-
-          key = os.environ.get("WAKATIME_API_KEY", "").strip()
-
-          if not key:
-              raise SystemExit("ERROR: WAKATIME_API_KEY is missing.")
-
-          encoded = base64.b64encode(
-              f"{key}:".encode()
-          ).decode()
-
-          url = (
-              "https://wakatime.com/api/v1/"
-              "users/current/stats/last_7_days"
-          )
-
-          request = urllib.request.Request(
-              url,
-              headers={
-                  "Authorization": f"Basic {encoded}",
-                  "Accept": "application/json"
-              }
-          )
-
-          try:
-              with urllib.request.urlopen(
-                  request, timeout=30
-              ) as response:
-                  result = json.loads(response.read())
-
-              data = result.get("data") or {}
-
-              print("WakaTime API: CONNECTED")
-              print("Period:", data.get("start"), "-", data.get("end"))
-              print("Total:", data.get("human_readable_total"))
-              print("Daily average:", data.get("human_readable_daily_average"))
-
-              languages = data.get("languages") or []
-              print("Languages found:", len(languages))
-
-              for language in languages[:8]:
-                  print(
-                      language.get("name"),
-                      "-",
-                      language.get("text")
-                  )
-
-              if not data.get("human_readable_total"):
-                  print("WARNING: No activity returned by the API.")
-
-          except urllib.error.HTTPError as error:
-              raise SystemExit(
-                  f"WakaTime API HTTP error: {error.code}"
-              )
-
-          except Exception as error:
-              raise SystemExit(
-                  f"WakaTime diagnostic failed: {type(error).__name__}"
-              )
-          PY
-
-      - name: Generate WakaTime README statistics
+      - name: Generate WakaTime Statistics
         uses: athul/waka-readme@master
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+
           SHOW_TITLE: true
           TIME_RANGE: last_7_days
+
           SHOW_TIME: true
           SHOW_TOTAL: true
+          SHOW_MASKED_TIME: true
+
           LANG_COUNT: 8
+          STOP_AT_OTHER: true
+
           COMMIT_MESSAGE: "docs: update WakaTime statistics"
           TARGET_BRANCH: main

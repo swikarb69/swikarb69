@@ -1,10 +1,10 @@
-
+```yaml
 name: Update WakaTime Stats
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: "0 0 * * *"
-  workflow_dispatch:
 
 permissions:
   contents: write
@@ -14,6 +14,43 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Diagnose WakaTime API
+        env:
+          WAKATIME_TOKEN: ${{ secrets.WAKATIME_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import base64
+          import urllib.request
+
+          token = os.environ["WAKATIME_TOKEN"].strip()
+          encoded = base64.b64encode(token.encode()).decode()
+
+          req = urllib.request.Request(
+              "https://wakatime.com/api/v1/users/current/stats/last_7_days",
+              headers={
+                  "Authorization": f"Basic {encoded}"
+              }
+          )
+
+          try:
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  result = json.loads(response.read())
+                  data = result.get("data") or {}
+
+                  print("HTTP STATUS:", response.status)
+                  print("DATA KEYS:", sorted(data.keys()))
+                  print("START:", data.get("start"))
+                  print("END:", data.get("end"))
+                  print("TOTAL:", data.get("human_readable_total"))
+                  print("LANGUAGES:", len(data.get("languages") or []))
+                  print("ERROR:", bool(result.get("error") or result.get("errors")))
+
+          except Exception as error:
+              print("DIAGNOSTIC ERROR:", type(error).__name__)
+          PY
+
       - uses: athul/waka-readme@master
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
@@ -22,3 +59,4 @@ jobs:
           SHOW_TIME: true
           SHOW_TOTAL: true
           LANG_COUNT: 8
+```

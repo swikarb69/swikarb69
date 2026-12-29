@@ -42,9 +42,9 @@ if something i've built helped or inspired you, consider buying me a coffee :)
 
 ### 📈 my github stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=swikarb69&show_icons=true&theme=transparent&hide_border=true)
+![GitHub Stats](./profile/stats.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=swikarb69&layout=compact&theme=transparent&hide_border=true)
+![Top Languages](./profile/top-langs.svg)
 
 ---
 

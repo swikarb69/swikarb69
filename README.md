@@ -26,7 +26,9 @@ currently learning, experimenting and occasionally breaking things :)
 
 ### 📊 this week i've been coding
 
-[![wakatime](https://github-readme-stats.vercel.app/api/wakatime?username=2233c8a2-727e-4228-b64c-ade450b8ba72&layout=compact&theme=transparent&hide_border=true)](https://wakatime.com/)
+<!--START_SECTION:waka-->
+
+<!--END_SECTION:waka-->
 
 ---
 

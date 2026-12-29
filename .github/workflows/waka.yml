@@ -1,4 +1,4 @@
-```yaml
+
 name: Update WakaTime Stats
 
 on:
@@ -29,9 +29,7 @@ jobs:
 
           req = urllib.request.Request(
               "https://wakatime.com/api/v1/users/current/stats/last_7_days",
-              headers={
-                  "Authorization": f"Basic {encoded}"
-              }
+              headers={"Authorization": f"Basic {encoded}"}
           )
 
           try:
@@ -45,7 +43,6 @@ jobs:
                   print("END:", data.get("end"))
                   print("TOTAL:", data.get("human_readable_total"))
                   print("LANGUAGES:", len(data.get("languages") or []))
-                  print("ERROR:", bool(result.get("error") or result.get("errors")))
 
           except Exception as error:
               print("DIAGNOSTIC ERROR:", type(error).__name__)
@@ -59,4 +56,3 @@ jobs:
           SHOW_TIME: true
           SHOW_TOTAL: true
           LANG_COUNT: 8
-```

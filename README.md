@@ -31,7 +31,7 @@ currently learning, experimenting and occasionally breaking things :)
 ```txt
 From: 22 December 2026 - To: 29 December 2026
 
-Total Time: 0 secs
+Total Time: 5 hrs 4 mins
 
 Other   5 hrs 4 mins          █████████████████████████   100.00 %
 ```

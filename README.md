@@ -29,11 +29,11 @@ currently learning, experimenting and occasionally breaking things :)
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 December 2026 - To: 31 December 2026
+From: 25 December 2026 - To: 01 January 2027
 
-Total Time: 13 hrs 17 mins
+Total Time: 12 hrs 58 mins
 
-Other    12 hrs 43 mins        ████████████████████████░   95.75 %
+Other    12 hrs 25 mins        ████████████████████████░   95.65 %
 ```
 
 <!--END_SECTION:waka-->
